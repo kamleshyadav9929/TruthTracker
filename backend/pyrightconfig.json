@@ -1,0 +1,21 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "venvPath": "c:/Users/9929r/Desktop/TruthTracker/backend",
+  "venv": ".venv",
+  "include": [
+    ".",
+    "app",
+    "validate_rules.py"
+  ],
+  "exclude": [
+    "**/__pycache__",
+    "**/*.pyc"
+  ],
+  "extraPaths": [
+    "."
+  ],
+  "reportMissingModuleSource": false,
+  "reportMissingImports": false,
+  "typeCheckingMode": "basic"
+}
